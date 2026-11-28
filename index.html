@@ -62,7 +62,6 @@
     .copy svg { width:20px; height:20px; }
     .copy[hidden], .copy .ok, .copy.done .idle { display:none; }
     .copy.done .ok { display:block; }
-    .card.gig, .card.gig:hover { transform:none; background:var(--panel); border-color:var(--line); }
     .date { display:grid; place-content:center; justify-items:center; width:46px; height:46px; flex:none; border:1px solid #777; border-radius:10px; line-height:1; }
     .date b { font-size:19px; }
     .date span { margin-top:3px; font-size:10px; letter-spacing:.08em; text-transform:uppercase; opacity:.8; }
@@ -89,6 +88,15 @@
    "email":"slightly.free.rock@gmail.com",
    "sameAs":["https://www.youtube.com/@SlightlyFree-s2g","https://www.instagram.com/slightly_free/"]}
   </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MusicEvent","name":"Agora Concerts Rock — Slightly Free, Big Horse",
+   "startDate":"2026-12-18T21:00:00+01:00","doorTime":"19:30","eventStatus":"https://schema.org/EventScheduled",
+   "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+   "location":{"@type":"Place","name":"Garage Vuille","address":{"@type":"PostalAddress","streetAddress":"Rue Haute 9","postalCode":"2720","addressLocality":"Tramelan","addressCountry":"CH"}},
+   "performer":[{"@type":"MusicGroup","name":"Slightly Free"},{"@type":"MusicGroup","name":"Big Horse"}],
+   "organizer":{"@type":"Organization","name":"Association Culturelle Tramelan"},
+   "isAccessibleForFree":true}
+  </script>
 </head>
 <body>
   <main class="wrap">
@@ -111,10 +119,16 @@
       <h2>Prochain concert</h2>
       <ul class="links">
         <li data-date="2026-12-18" style="--i:0">
-          <div class="card dark gig">
+          <a class="card dark" href="https://www.google.com/maps/search/?api=1&amp;query=Garage%20Vuille%2C%20Rue%20Haute%209%2C%202720%20Tramelan" target="_blank" rel="noopener" aria-label="Vendredi 18 décembre 2026, Agora Concerts Rock au Garage Vuille, Rue Haute 9, Tramelan. Portes 19h30, concerts dès 21h, avec Big Horse, collecte au chapeau. Voir sur la carte">
             <span class="date" aria-hidden="true"><b>18</b><span>déc.</span></span>
-            <span class="txt"><strong>Tramelan</strong><small>Vendredi 18 décembre 2026</small></span>
-          </div>
+            <span class="txt">
+              <strong>Agora Concerts Rock</strong>
+              <small>Ven. 18.12 · portes 19h30 · dès 21h</small>
+              <small>Garage Vuille, Rue Haute 9, Tramelan</small>
+              <small>Avec Big Horse · collecte au chapeau</small>
+            </span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.500-5.600-6.500-11a6.500 6.500 0 0 1 13 0c0 5.400-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.300"/></svg>
+          </a>
         </li>
       </ul>
     </section>
