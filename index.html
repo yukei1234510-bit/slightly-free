@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Slightly Free — Liens officiels</title>
+  <meta name="description" content="Slightly Free — groupe rock-pop du Jura-Bernois. Musique, vidéos, booking et rider technique.">
+  <meta name="theme-color" content="#090909">
+
+  <!-- Aperçu lors du partage (WhatsApp, Messenger, Discord…).
+       Si l’adresse du site change, mettre à jour les 3 lignes ci-dessous. -->
+  <link rel="canonical" href="https://yukei1234510-bit.github.io/slightly-free/">
+  <meta property="og:url" content="https://yukei1234510-bit.github.io/slightly-free/">
+  <meta property="og:image" content="https://yukei1234510-bit.github.io/slightly-free/assets/partage.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Slightly Free">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <meta property="og:site_name" content="Slightly Free">
+  <meta property="og:title" content="Slightly Free — Liens officiels">
+  <meta property="og:description" content="Groupe rock-pop du Jura-Bernois. Musique, vidéos, booking et rider technique.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icone-192.png">
+  <link rel="apple-touch-icon" href="assets/icone-180.png">
+
+  <style>
+    :root { color-scheme:dark; --bg:#090909; --panel:#161616; --line:#444; --muted:#b4b4b4; --white:#f5f5f5; }
+    * { box-sizing:border-box; }
+    html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+    body { margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center; color:var(--white);
+      background:radial-gradient(ellipse at 50% -15%,#343434 0%,transparent 48%) no-repeat, linear-gradient(180deg,#111 0%,var(--bg) 58%) no-repeat var(--bg);
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+    .wrap { width:min(100% - 32px,520px); padding:calc(36px + env(safe-area-inset-top)) 0 calc(28px + env(safe-area-inset-bottom)); }
+    header { text-align:center; }
+    h1 { margin:0 0 22px; }
+    .logo { display:block; width:min(88%,380px); height:auto; margin:0 auto; filter:drop-shadow(0 10px 30px rgba(0,0,0,.6)); }
+    .tagline { color:var(--muted); font-size:15px; line-height:1.6; margin:0 auto; max-width:390px; text-wrap:balance; }
+    .tagline + .tagline { margin-top:8px; font-size:13px; }
+    .rule { height:1px; background:linear-gradient(90deg,transparent,#555,transparent); margin:28px 0 24px; }
+    h2 { color:#a0a0a0; font-size:11px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; margin:26px 0 12px 3px; }
+    .rule + h2 { margin-top:0; }
+    .links { display:grid; gap:11px; margin:0; padding:0; list-style:none; }
+    .links li { display:flex; gap:8px; min-width:0; }
+    .card { display:flex; align-items:center; gap:15px; flex:1; min-width:0; min-height:68px; padding:13px 17px;
+      border:1px solid #eee; border-radius:12px; background:#f2f2f2; color:#111; text-decoration:none;
+      transition:transform .18s ease,background .18s ease,border-color .18s ease; }
+    .card.dark, .copy { background:var(--panel); color:var(--white); border:1px solid var(--line); }
+    .card:active { transform:scale(.985); }
+    @media (hover:hover) {
+      .card:hover { transform:translateY(-2px); background:#fff; }
+      .card.dark:hover, .copy:hover { background:#222; border-color:#777; }
+    }
+    :focus-visible { outline:3px solid #fff; outline-offset:3px; }
+    svg { width:24px; height:24px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+    .txt { min-width:0; }
+    .card strong { display:block; font-size:14px; letter-spacing:.08em; text-transform:uppercase; }
+    .card small { display:block; margin-top:3px; font-size:12.5px; opacity:.78; overflow-wrap:anywhere; }
+    .arrow { margin-left:auto; width:18px; height:18px; opacity:.6; }
+    .copy { display:grid; place-items:center; width:56px; flex:none; padding:0; border-radius:12px; cursor:pointer; transition:background .18s ease,border-color .18s ease; }
+    .copy svg { width:20px; height:20px; }
+    .copy[hidden], .copy .ok, .copy.done .idle { display:none; }
+    .copy.done .ok { display:block; }
+    footer { text-align:center; margin-top:34px; color:#969696; font-size:11px; letter-spacing:.16em; text-transform:uppercase; }
+    .sr { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+    @media (max-width:374px) {
+      .tagline { font-size:13px; } .tagline + .tagline { font-size:12px; }
+      .wrap { width:calc(100% - 24px); } .card { gap:11px; padding:12px; } .copy { width:46px; }
+      .card strong { font-size:13px; letter-spacing:.05em; } .card small { font-size:12px; }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      header, .links li { animation:in .5s ease both; }
+      .links li { animation-delay:calc(.08s + var(--i)*.06s); }
+      @keyframes in { from { opacity:0; transform:translateY(10px); } }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .card, .copy { transition:none; }
+      .card:hover, .card:active { transform:none; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MusicGroup","name":"Slightly Free","genre":["Rock","Pop rock"],
+   "email":"slightly.free.rock@gmail.com",
+   "sameAs":["https://www.youtube.com/@SlightlyFree-s2g","https://www.instagram.com/slightly_free/"]}
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>
+        <picture>
+          <source srcset="assets/logo.webp" type="image/webp">
+          <img class="logo" src="assets/logo.png" width="760" height="546" alt="Slightly Free" fetchpriority="high">
+        </picture>
+      </h1>
+      <p class="tagline">Groupe rock-pop du Jura-Bernois<br>Compositions originales &amp; reprises revisitées</p>
+      <p class="tagline">Anime openings · Green Day · Muse · Linkin Park</p>
+    </header>
+
+    <div class="rule"></div>
+
+    <h2>Écouter &amp; suivre</h2>
+    <ul class="links">
+      <li style="--i:0">
+        <a class="card" href="https://www.youtube.com/@SlightlyFree-s2g" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>
+          <span class="txt"><strong>YouTube</strong><small>Vidéos, musique et live</small></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </li>
+      <li style="--i:1">
+        <a class="card" href="https://www.instagram.com/slightly_free/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>
+          <span class="txt"><strong>Instagram</strong><small>Actus, concerts et coulisses</small></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </li>
+    </ul>
+
+    <h2>Programmateurs &amp; salles</h2>
+    <ul class="links">
+      <li style="--i:2">
+        <a class="card dark" href="mailto:slightly.free.rock@gmail.com?subject=Booking%20Slightly%20Free">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg>
+          <span class="txt"><strong>Booking / Contact</strong><small>slightly.free.rock@gmail.com</small></span>
+        </a>
+        <button class="copy" type="button" hidden aria-label="Copier l’adresse e-mail" title="Copier l’adresse e-mail">
+          <svg class="idle" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5.500 15A1.500 1.500 0 0 1 4 13.500V6a2 2 0 0 1 2-2h7.500A1.500 1.500 0 0 1 15 5.500"/></svg>
+          <svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>
+        </button>
+      </li>
+      <li style="--i:3">
+        <a class="card dark" href="assets/rider-technique-slightly-free.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4.500-4.500L12 15l4.500-4.500M5 19.500h14"/></svg>
+          <span class="txt"><strong>Rider technique</strong><small>PDF · 1,3 Mo</small></span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </li>
+    </ul>
+
+    <p class="sr" role="status" id="status"></p>
+    <footer>Slightly Free · Jura-Bernois · Switzerland</footer>
+  </main>
+
+  <script>
+    // Bouton « copier l'e-mail » : affiché seulement si le navigateur le permet.
+    (function () {
+      var btn = document.querySelector('.copy'), msg = document.getElementById('status'), timer;
+      if (!navigator.clipboard) return;
+      btn.hidden = false;
+      btn.addEventListener('click', function () {
+        navigator.clipboard.writeText('slightly.free.rock@gmail.com').then(function () {
+          btn.classList.add('done');
+          msg.textContent = 'Adresse e-mail copiée';
+          clearTimeout(timer);
+          timer = setTimeout(function () { btn.classList.remove('done'); msg.textContent = ''; }, 2000);
+        }, function () { msg.textContent = 'Copie impossible'; });
+      });
+    })();
+  </script>
+</body>
+</html>
